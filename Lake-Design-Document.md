@@ -2,9 +2,9 @@ Lake is designed to be a system that simulates a world with agents that behave i
 
 # High-Level Breakdown
 
-* World
-   * AgentPrime
-      * imagined world
+* World (procgen generates worldrep)
+   * AgentPrime (Lake)
+      * imagined world (SOILIE generates imworlds)
           * imagined agents
    * Agent2
    * Agent3
@@ -24,4 +24,4 @@ AgentPrime is the agent that serves as the primary agent model of human cognitio
 
 ### Imagined World
 
-AgentPrime can use its imagination (SOILIE) to create imagined scenarios (imworlds). SOILIE is a kind of procedural generation, but unlike the procgen that creates the worldrep, SOILIE is intended to work like human imagination does. An imworld might have imagined agents in it, which are different from the other agents directly in the worldrep.
+AgentPrime can use its imagination (SOILIE) to create imagined scenarios, or imaginings (imworlds). SOILIE is a kind of procedural generation, but unlike the procgen that creates the worldrep, SOILIE is intended to work like human imagination does. An imworld might have imagined agents in it, which are different from the other agents directly in the worldrep.
