@@ -4,6 +4,8 @@ Lake is designed to be a system that simulates a world with agents that behave i
 
 * World
    * AgentPrime
+      * imagined world
+          * imagined agents
    * Agent2
    * Agent3
-   * Agent_n_
+   * Agentn
