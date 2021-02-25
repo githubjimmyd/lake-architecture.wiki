@@ -3,5 +3,5 @@ Lake is designed to be a system that simulates a world with agents that behave i
 # High-Level Breakdown
 
 * World
-** AgentPrime
+   * AgentPrime
 * What?
